@@ -1,0 +1,20 @@
+{
+  "name": "dipdipdipdip",
+  "description": "Turn a GitHub pull request into a review request written as 19th-century epistolary correspondence, in the style of the Family Guy quill-and-inkwell gag.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Hassam Sheikh",
+    "url": "https://github.com/HassamSheikh"
+  },
+  "homepage": "https://github.com/HassamSheikh/dipdipdipdip",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "pull-request",
+    "code-review",
+    "claude-code",
+    "skill",
+    "fun"
+  ],
+  "skills": "./skills/"
+}

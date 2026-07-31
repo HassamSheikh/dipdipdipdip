@@ -1,0 +1,19 @@
+{
+  "name": "dipdipdipdip",
+  "owner": {
+    "name": "Hassam Sheikh",
+    "url": "https://github.com/HassamSheikh"
+  },
+  "plugins": [
+    {
+      "name": "dipdipdipdip",
+      "description": "Turn a GitHub pull request into a review request written as 19th-century epistolary correspondence, in the style of the Family Guy quill-and-inkwell gag.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Hassam Sheikh",
+        "url": "https://github.com/HassamSheikh"
+      }
+    }
+  ]
+}
